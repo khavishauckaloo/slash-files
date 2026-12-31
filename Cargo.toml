@@ -1,0 +1,52 @@
+[package]
+name = "slash-files"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.92"
+description = "A file manager for the Linux desktop"
+license = "Apache-2.0"
+authors = ["Khavish Auckaloo"]
+repository = "https://github.com/khavishauckaloo/slash-files"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+vte = { package = "vte4", version = "0.10", features = ["v0_76"] }
+sv = { package = "sourceview5", version = "0.11" }
+async-channel = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+ignore = "0.4"
+trash = { version = "5", default-features = false, features = ["freedesktop", "jiff"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "ico", "tiff", "pnm", "qoi", "tga"] }
+resvg = { version = "0.45", default-features = false, features = ["text", "system-fonts"] }
+png = "0.18"
+zip = { version = "9", default-features = false, features = ["deflate", "aes-crypto", "bzip2", "zstd"] }
+tar = "0.4"
+flate2 = "1"
+bzip2 = "0.6"
+xz2 = "0.1"
+zstd = "0.14"
+sevenz-rust2 = { version = "0.20" }
+md-5 = "0.10"
+sha1 = "0.10"
+sha2 = "0.10"
+blake3 = "1"
+libc = "0.2"
+tempfile = "3"
+kamadak-exif = "0.6"
+lofty = "0.22"
+
+[features]
+# For tools/test-drives.sh only: treats disk images as USB sticks. Never release with it.
+loop-devices = []
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+
+[profile.dev]
+opt-level = 1
+debug = 0

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.khavishauckaloo.SlashFiles</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <name>Slash Files</name>
+  <summary>A native Linux file manager with one fixed, quiet look</summary>
+  <developer id="io.github.khavishauckaloo"><name>Khavish Auckaloo</name></developer>
+  <description>
+    <p>Slash Files is a file manager for the Linux desktop with tabs, a split view, search inside files, archives, a terminal and a preview panel. Almost everything can be undone.</p>
+  </description>
+  <launchable type="desktop-id">io.github.khavishauckaloo.SlashFiles.desktop</launchable>
+  <url type="homepage">https://github.com/khavishauckaloo/slash-files</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-31"/>
+  </releases>
+</component>
