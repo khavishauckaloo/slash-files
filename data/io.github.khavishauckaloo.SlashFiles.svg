@@ -1,3 +1,3 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
-<rect x="4" y="4" width="120" height="120" rx="28" fill="#1e1e1e" stroke="#e5e7eb" stroke-width="6"/><g transform="translate(64 64) scale(.94) translate(-64 -64)"><path d="M26 42a8 8 0 0 1 8-8h18a8 8 0 0 1 6 3l6 7h30a8 8 0 0 1 8 8v8H26Z" fill="#9ca0a8" opacity="1"/><rect x="26" y="52" width="76" height="42" rx="9" fill="#e5e7eb" opacity="1"/></g>
+<rect x="4" y="4" width="120" height="120" rx="28" fill="#1e1e1e" stroke="#e5e7eb" stroke-width="6"/><g transform="translate(64 64) scale(.94) translate(-64 -64)"><path d="M26 42a8 8 0 0 1 8-8h18a8 8 0 0 1 6 3l6 7h30a8 8 0 0 1 8 8v8H26Z" fill="#c45cff" opacity="1"/><rect x="26" y="52" width="76" height="42" rx="9" fill="#e5e7eb" opacity="1"/></g>
 </svg>
