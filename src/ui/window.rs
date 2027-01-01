@@ -101,14 +101,14 @@ impl Window {
         let s = config::get(Clone::clone);
         let win = adw::ApplicationWindow::builder()
             .application(app)
-            .title("Slash Files")
+            .title("Xorez Files")
             .default_width(s.width)
             .default_height(s.height)
             .width_request(480)
             .height_request(360)
             .icon_name(crate::APP_ID)
             .build();
-        win.add_css_class("slash");
+        win.add_css_class("xorez");
         if s.maximized {
             win.maximize();
         }
@@ -2309,7 +2309,7 @@ impl Window {
         };
         for t in [
             "xdg-terminal-exec",
-            "slash-terminal",
+            "xorez-terminal",
             "ptyxis",
             "gnome-terminal",
             "kgx",

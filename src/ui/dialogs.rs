@@ -56,7 +56,7 @@ pub fn form(title: &str, ok: &str, width: i32) -> Form {
         .content_width(width)
         .title(title)
         .build();
-    dlg.add_css_class("slash");
+    dlg.add_css_class("xorez");
     let d = dlg.downgrade();
     x.connect_clicked(move |_| {
         if let Some(d) = d.upgrade() {
@@ -121,7 +121,7 @@ pub fn words(text: &str) -> gtk::Label {
 
 pub async fn confirm(win: &Rc<Window>, title: &str, body: &str, yes: &str, danger: bool) -> bool {
     let d = adw::AlertDialog::new(Some(title), Some(body));
-    d.add_css_class("slash");
+    d.add_css_class("xorez");
     d.add_responses(&[("no", "Cancel"), ("yes", yes)]);
     d.set_response_appearance(
         "yes",
@@ -494,7 +494,7 @@ pub async fn conflict(win: &Rc<Window>, c: Conflict) -> (Answer, bool) {
             format!("Replacing “{name}” cannot be undone.")
         }),
     );
-    d.add_css_class("slash");
+    d.add_css_class("xorez");
     let b = gtk::Box::new(gtk::Orientation::Vertical, 10);
     for (label, f) in [("Existing", &c.dest), ("New", &c.src)] {
         if let Some(x) = Data::query(f) {
@@ -921,12 +921,12 @@ pub fn about(win: &Rc<Window>) {
         .build();
     i.set_paintable(Some(&super::logo()));
     f.body.append(&i);
-    let t = gtk::Label::new(Some("Slash Files"));
+    let t = gtk::Label::new(Some("Xorez Files"));
     t.add_css_class("h1");
     f.body.append(&t);
     for s in [
         concat!("Version ", env!("CARGO_PKG_VERSION")),
-        "Made by Khavish Auckaloo",
+        "Part of Xorez. Built by Khavish Auckaloo.",
         "Apache License 2.0. Icons from Lucide (ISC).",
     ] {
         let l = note(s);

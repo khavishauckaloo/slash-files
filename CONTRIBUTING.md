@@ -1,4 +1,4 @@
-# Working on Slash Files
+# Working on Xorez Files
 
 [ARCHITECTURE.md](ARCHITECTURE.md) describes the code.
 
@@ -12,8 +12,8 @@ bash tools/test.sh
 ## Setting up
 
 ```bash
-git clone https://github.com/khavishauckaloo/slash-files.git
-cd slash-files
+git clone https://github.com/khavishauckaloo/xorez-files.git
+cd xorez-files
 sudo apt install cargo rustfmt rust-clippy build-essential pkg-config libgtk-4-dev libadwaita-1-dev libvte-2.91-gtk4-dev libgtksourceview-5-dev fonts-liberation
 bash scripts/dev.sh
 ```
@@ -60,7 +60,7 @@ Changes to documentation, CI or tests do not need a new version.
 3. Commit, then push a tag:
 
 ```bash
-git tag -a v1.0.0 -m "Slash Files 1.0.0"
+git tag -a v1.0.0 -m "Xorez Files 1.0.0"
 git push origin v1.0.0
 ```
 

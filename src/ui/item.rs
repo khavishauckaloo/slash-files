@@ -149,7 +149,7 @@ mod imp {
     }
     #[glib::object_subclass]
     impl ObjectSubclass for Item {
-        const NAME: &'static str = "SlashItem";
+        const NAME: &'static str = "XorezItem";
         type Type = super::Item;
     }
     #[glib::derived_properties]
@@ -247,7 +247,7 @@ pub fn read(
             let mut batch = Vec::with_capacity(1000);
             while let Some(i) = e.next_file(Some(&cancel))? {
                 // Files a copy is still writing.
-                if i.name().to_string_lossy().starts_with(".~slash-") {
+                if i.name().to_string_lossy().starts_with(".~xorez-") {
                     continue;
                 }
                 let target = i

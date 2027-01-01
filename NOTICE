@@ -1,11 +1,11 @@
-Slash Files
+Xorez Files
 Copyright 2026 Khavish Auckaloo
 
 Licensed under the Apache License, Version 2.0. On Debian and Ubuntu the full
 text is in /usr/share/common-licenses/Apache-2.0.
 
 The licences of the Rust libraries inside the program are in
-data/third-party.txt, installed as /usr/share/doc/slash-files/third-party.txt.gz.
+data/third-party.txt, installed as /usr/share/doc/xorez-files/third-party.txt.gz.
 
 Icons from Lucide, https://lucide.dev, under this licence:
 

@@ -60,7 +60,7 @@ mod tests {
 
     #[test]
     fn the_desktop_file_lists_every_type() {
-        let desktop = include_str!("../data/io.github.khavishauckaloo.SlashFiles.desktop");
+        let desktop = include_str!("../data/io.github.khavishauckaloo.XorezFiles.desktop");
         let listed = desktop
             .lines()
             .find_map(|l| l.strip_prefix("MimeType="))

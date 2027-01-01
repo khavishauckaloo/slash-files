@@ -1,4 +1,4 @@
-//! Slash Files, a file manager for the Linux desktop.
+//! Xorez Files, a file manager for the Linux desktop.
 
 mod archive;
 mod config;
@@ -9,6 +9,7 @@ mod filter;
 mod git;
 mod icons_data;
 mod kinds;
+mod migrate;
 mod ops;
 mod order;
 mod rename;
@@ -20,10 +21,10 @@ mod ui;
 
 use gtk::{gio, glib, prelude::*};
 
-pub const APP_ID: &str = "io.github.khavishauckaloo.SlashFiles";
+pub const APP_ID: &str = "io.github.khavishauckaloo.XorezFiles";
 
 const HELP: &str = "\
-Usage: slash-files [OPTION] [FOLDER or FILE]...
+Usage: xorez-files [OPTION] [FOLDER or FILE]...
 
 Opens each folder in a tab. A file is shown selected in its folder, and an
 archive or ISO image given there is opened.
@@ -47,18 +48,19 @@ fn main() -> glib::ExitCode {
                 } else {
                     ""
                 };
-                println!("slash-files {}{test}", env!("CARGO_PKG_VERSION"));
+                println!("xorez-files {}{test}", env!("CARGO_PKG_VERSION"));
                 return glib::ExitCode::SUCCESS;
             }
             "-n" | "--new-window" | "-s" | "--select" | "--gapplication-service" => {}
             a if a.starts_with('-') && a.len() > 1 => {
-                eprintln!("slash-files: unknown option {a}\n\n{HELP}");
+                eprintln!("xorez-files: unknown option {a}\n\n{HELP}");
                 return glib::ExitCode::from(2);
             }
             _ => {}
         }
     }
-    glib::set_application_name("Slash Files");
+    migrate::run(&glib::user_config_dir(), &glib::user_data_dir());
+    glib::set_application_name("Xorez Files");
     glib::set_prgname(Some(APP_ID));
     let app = adw::Application::builder()
         .application_id(APP_ID)
@@ -151,7 +153,7 @@ fn open(app: &adw::Application, files: Vec<gio::File>, new: bool, select: bool) 
             show.push(f);
         } else {
             eprintln!(
-                "slash-files: {} does not exist",
+                "xorez-files: {} does not exist",
                 f.path()
                     .map_or(f.uri().to_string(), |p| p.display().to_string())
             );

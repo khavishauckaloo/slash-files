@@ -1,5 +1,5 @@
-/* Surfaces and text from khavishauckaloo.github.io, with the green of Slash
-   Terminal kept for things that are active or in progress. */
+/* Surfaces and text from khavishauckaloo.github.io, with an amethyst
+   accent for things that are active or in progress. */
 @define-color s_bg #131313;
 @define-color s_side #101010;
 @define-color s_card #181818;
@@ -7,8 +7,8 @@
 @define-color s_line #2c2c2c;
 @define-color s_fg #eeeeee;
 @define-color s_mut #b4b4b4;
-@define-color s_ac #7fb08f;
-@define-color s_sel #26342b;
+@define-color s_ac #c45cff;
+@define-color s_sel #2e1f3d;
 
 @define-color window_bg_color @s_bg;
 @define-color window_fg_color @s_fg;
@@ -29,12 +29,12 @@
 @define-color destructive_color #dd8b7c;
 @define-color destructive_bg_color #a8503f;
 
-window.slash, window.slash dialog, window.slash popover, dialog.slash {
+window.xorez, window.xorez dialog, window.xorez popover, dialog.xorez {
   font-family: "Liberation Mono", "Ubuntu Mono", monospace;
   font-size: 13.5px;
 }
-window.slash { background: @s_bg; color: @s_fg; }
-window.slash .mut, dialog .mut { color: @s_mut; }
+window.xorez { background: @s_bg; color: @s_fg; }
+window.xorez .mut, dialog .mut { color: @s_mut; }
 .small { font-size: 12.5px; }
 .strong { font-weight: 700; }
 .h1 { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; }
@@ -98,7 +98,7 @@ levelbar.full block.filled { background: #dd8b7c; }
 .pane columnview row > cell { padding: 0; border: none; }
 .pane columnview row:hover { background: #202020; }
 .pane columnview row:selected { background: @s_sel; color: #fff; }
-.pane columnview row:selected:hover, .pane gridview > child:selected:hover { background: #2d3e33; }
+.pane columnview row:selected:hover, .pane gridview > child:selected:hover { background: #38254a; }
 .pane rubberband, rubberband { background: alpha(@s_ac, 0.14); border: 1px solid alpha(@s_ac, 0.6); border-radius: 4px; }
 .cell { padding: 11px 9px 10px; }
 .cell-row { padding: 7px 12px; }
@@ -168,15 +168,15 @@ popover separator { background: #353535; margin: 3px 6px; }
 .palette entry { border: none; background: none; min-height: 50px; font-size: 15px; outline: none; box-shadow: none; }
 .keycap { font-size: 11.5px; font-weight: 700; color: #dadada; background: #232323; border: 1px solid #363636; border-bottom-width: 2px; border-radius: 6px; padding: 1px 7px; }
 .badge { border-radius: 10px; min-width: 38px; min-height: 38px; background: @s_soft; color: @s_ac; }
-window.slash .bad, dialog .bad { color: #dd8b7c; }
-window.slash .good, dialog .good { color: @s_ac; }
-.bar { background: #3b5143; border-radius: 5px; min-height: 8px; }
+window.xorez .bad, dialog .bad { color: #dd8b7c; }
+window.xorez .good, dialog .good { color: @s_ac; }
+.bar { background: #57337a; border-radius: 5px; min-height: 8px; }
 /* messages: light on the dark window, so they are seen */
 toast { background: #f4f6f5; color: #111; border: none; border-radius: 40px; padding: 6px 8px 6px 8px; min-height: 40px; box-shadow: 0 0 0 1px rgba(0,0,0,0.6), 0 12px 34px rgba(0,0,0,0.65); margin-bottom: 14px; }
 toast .message { padding: 0 8px 0 2px; font-weight: 700; }
 toast .message label { color: #111; }
 toast .message .mark { border-radius: 40px; min-width: 18px; min-height: 18px; padding: 6px; color: #111; }
-toast .message.good .mark { background: #7fb08f; }
+toast .message.good .mark { background: #c45cff; }
 toast .message.info .mark { background: #a9c3e0; }
 toast .message.bad .mark { background: #c4402f; color: #fff; }
 toast .message.bad label { color: #9d2b1d; }
@@ -207,7 +207,7 @@ popover button.flat label { margin: 0; }
 .swatch:hover { background: @s_soft; }
 .swatch:checked { border-color: #e5e7eb; background: @s_soft; }
 .state-on, .state-off { font-size: 12px; font-weight: 700; border-radius: 20px; padding: 0 9px; }
-.state-on { background: @s_sel; color: #a8d4b6; }
+.state-on { background: @s_sel; color: #d9a8ff; }
 .state-off { background: #262626; color: #b4b4b4; }
 .statusbar button.text { min-width: 0; min-height: 28px; padding: 0 16px; font-weight: 400; font-size: 12.5px; color: #dadada; }
 .statusbar button.text:hover { background: @s_soft; color: #fff; }
@@ -236,15 +236,15 @@ popover.sheet > contents { padding: 14px 6px 14px 16px; }
 .panel .section:first-child { margin-top: 0; }
 .panel checkbutton.pick { padding: 5px 2px; }
 .panel .sub { margin: 0 0 4px 28px; }
-.panel .number { color: #111; background: #7fb08f; border-radius: 99px; min-width: 20px; font-size: 11px; font-weight: bold; padding: 1px 0; }
+.panel .number { color: #111; background: #c45cff; border-radius: 99px; min-width: 20px; font-size: 11px; font-weight: bold; padding: 1px 0; }
 .panel .apart { margin: 8px 0 4px 0; }
 .panel .wrong { color: #eda294; font-size: 12px; margin-right: 10px; }
 .panel entry { min-height: 34px; }
-.panel button.go { background: #7fb08f; border-color: #7fb08f; color: #111; font-weight: bold; }
+.panel button.go { background: #c45cff; border-color: #c45cff; color: #111; font-weight: bold; }
 .panel button.go label { color: #111; }
 .panel > box:last-child { margin-right: 10px; }
 .panel calendar { padding: 4px; }
-.panel calendar > grid > label.day-number:selected { background-color: #7fb08f; color: #111; border-radius: 6px; }
+.panel calendar > grid > label.day-number:selected { background-color: #c45cff; color: #111; border-radius: 6px; }
 
 /* Panels and menus hang from buttons in the bars, whose own rules for buttons
    must not reach inside them. */
@@ -269,3 +269,23 @@ menubutton.filter.on > button { background: @s_soft; border-color: @s_ac; color:
 /* Icon size in the menu */
 .zoomrow { padding: 4px 8px 6px 12px; }
 .zoomrow .zoomval { font-weight: bold; }
+
+/* Amethyst: borders, glows and accents that break up the greys. */
+window.xorez { background-image: radial-gradient(farthest-corner at 100% 0%, alpha(#c45cff, 0.13), transparent 55%); }
+.topbar, .statusbar, .sidebar-pane, .preview, .findbar, .jobs, tabbar .box { background-color: transparent; border-color: alpha(#c45cff, 0.38); }
+.pane, .pane-title, .trashbar, .term, .term-head { border-color: alpha(#c45cff, 0.38); }
+.pane { background-color: alpha(@s_card, 0.86); }
+.views, .pathbar, .findbar entry, .chip, menubutton.filter > button, .boxed, .preview .frame, .look .frame { border-color: alpha(#c45cff, 0.38); }
+.pathbar:hover, .chip:hover, menubutton.filter > button:hover { border-color: @s_ac; }
+.sidebar-pane row.here { background: alpha(#c45cff, 0.14); box-shadow: inset 3px 0 0 @s_ac; }
+.sidebar-pane row.head, .facts .key, .panel .section { color: @s_ac; }
+.pane gridview > child:hover, .pane columnview row:hover { background: alpha(#c45cff, 0.1); }
+popover > contents, dialog sheet, floating-sheet > sheet { border: 1px solid alpha(#c45cff, 0.45); box-shadow: 0 14px 40px rgba(0,0,0,0.5), 0 0 18px alpha(#c45cff, 0.18); }
+popover modelbutton:hover, popover modelbutton:selected, .palette row:selected { background: alpha(#c45cff, 0.16); }
+.pill.go, .panel button.go, button.suggested-action { background: linear-gradient(135deg, #c45cff, #8b2fd0); border-color: #c45cff; color: #fff; }
+.pill.go:hover, .panel button.go:hover, button.suggested-action:hover { background: linear-gradient(135deg, #d385ff, #9d3fe6); }
+.pill.go:disabled { background: @s_soft; }
+.panel button.go label { color: #fff; }
+progressbar trough { background: alpha(#c45cff, 0.14); }
+progressbar progress { background: linear-gradient(90deg, #8b2fd0, #c45cff); }
+.badge { background: alpha(#c45cff, 0.14); box-shadow: 0 0 14px alpha(#c45cff, 0.25); }

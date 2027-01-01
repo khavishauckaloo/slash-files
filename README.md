@@ -1,15 +1,15 @@
 <p align="center">
-  <img src=".github/icon.png" width="128" alt="Slash Files icon">
+  <img src=".github/icon.png" width="128" alt="Xorez Files icon">
 </p>
 
-<h1 align="center">Slash Files</h1>
+<h1 align="center">Xorez Files</h1>
 
 <p align="center"><i>One look. All your files. Nothing in the way.</i></p>
 
 <p align="center">
-  <a href="https://github.com/khavishauckaloo/slash-files/actions/workflows/tests.yml"><img src="https://github.com/khavishauckaloo/slash-files/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
-  <a href="https://github.com/khavishauckaloo/slash-files/releases/latest"><img src="https://img.shields.io/github/v/release/khavishauckaloo/slash-files?color=4682b4" alt="Latest release"></a>
-  <a href="https://github.com/khavishauckaloo/slash-files/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="Apache License 2.0"></a>
+  <a href="https://github.com/khavishauckaloo/xorez-files/actions/workflows/tests.yml"><img src="https://github.com/khavishauckaloo/xorez-files/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/khavishauckaloo/xorez-files/releases/latest"><img src="https://img.shields.io/github/v/release/khavishauckaloo/xorez-files?color=4682b4" alt="Latest release"></a>
+  <a href="https://github.com/khavishauckaloo/xorez-files/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="Apache License 2.0"></a>
   <img src="https://img.shields.io/badge/platform-Linux-lightgrey" alt="Linux">
 </p>
 
@@ -20,7 +20,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#features"><b>Features</b></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://github.com/khavishauckaloo/slash-files/releases"><b>Releases</b></a>
+  <a href="https://github.com/khavishauckaloo/xorez-files/releases"><b>Releases</b></a>
   &nbsp;&middot;&nbsp;
   <a href="TESTING.md"><b>Testing</b></a>
   &nbsp;&middot;&nbsp;
@@ -49,12 +49,12 @@
 
 ## What it does
 
-Slash Files is a file manager for the Linux desktop. It has tabs, a split view,
+Xorez Files is a file manager for the Linux desktop. It has tabs, a split view,
 search, tags, a preview panel and a terminal, and it can undo almost everything
 it does to your files.
 
 It has one dark look, the same as [my website](https://khavishauckaloo.github.io)
-and [Slash Terminal](https://github.com/khavishauckaloo/slash-terminal). Your
+and [Xorez Terminal](https://github.com/khavishauckaloo/xorez-terminal). Your
 desktop theme does not change it, and it does not change your desktop.
 
 ## Systems tested
@@ -72,25 +72,25 @@ is no Windows or macOS version.
 
 ### Package (Ubuntu)
 
-Download [slash-files_amd64.deb](https://github.com/khavishauckaloo/slash-files/releases/latest/download/slash-files_amd64.deb),
+Download [xorez-files_amd64.deb](https://github.com/khavishauckaloo/xorez-files/releases/latest/download/xorez-files_amd64.deb),
 then, in the folder it is in:
 
 ```bash
-sudo apt install ./slash-files_amd64.deb
+sudo apt install ./xorez-files_amd64.deb
 ```
 
 `apt` also installs what the features need: tools for drives, archives,
 thumbnails, media, phones and servers. The `universe` part of Ubuntu has to be
 on, which it is by default.
 
-Open **Slash Files** from the app grid, or run `slash-files`. The package is for
+Open **Xorez Files** from the app grid, or run `xorez-files`. The package is for
 64-bit Intel and AMD computers. On ARM, install from source.
 
 ### From source
 
 ```bash
-git clone https://github.com/khavishauckaloo/slash-files.git
-cd slash-files
+git clone https://github.com/khavishauckaloo/xorez-files.git
+cd xorez-files
 bash scripts/install.sh
 ```
 
@@ -221,7 +221,7 @@ opens as a read-only drive in the sidebar. Eject it there when you are done.
 
 ### Show in folder
 
-When Slash Files is your [default file manager](#default-file-manager), **Show
+When Xorez Files is your [default file manager](#default-file-manager), **Show
 in folder** in a browser or another app opens the folder here with the file
 selected.
 
@@ -362,7 +362,7 @@ Everything else is in the palette.
 ## Command line
 
 ```
-slash-files [options] [folder or file...]
+xorez-files [options] [folder or file...]
 ```
 
 Each folder opens in a tab. A file is shown selected in its folder, and an
@@ -392,13 +392,16 @@ xdg-mime default org.gnome.Nautilus.desktop inode/directory application/zip
 
 ## Updating
 
+**Coming from Slash Files?** Install the Xorez Files package. It removes the old one and
+keeps your settings, tags, stars and bookmarks.
+
 Install the newer `.deb` the same way. The app does not check for updates.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
-| **Show in folder** opens another file manager | Make Slash Files the default, then log out and back in |
+| **Show in folder** opens another file manager | Make Xorez Files the default, then log out and back in |
 | Thumbnails, drives, archives, phones or servers do not work after installing from source without `apt` | Install `udisks2`, `gvfs`, `7zip`, `bsdtar`, `poppler-utils` and `ffmpegthumbnailer` |
 | A disk image does not open | The image may be damaged |
 | A RAR with a password does not open | `sudo apt install 7zip-rar` |
@@ -408,8 +411,8 @@ Install the newer `.deb` the same way. The app does not check for updates.
 
 | What | Where |
 |---|---|
-| Settings and open tabs | `~/.config/slash-files/settings.json` |
-| Stars and tags | `~/.local/share/slash-files/marks.json` |
+| Settings and open tabs | `~/.config/xorez-files/settings.json` |
+| Stars and tags | `~/.local/share/xorez-files/marks.json` |
 | Bookmarks | `~/.config/gtk-3.0/bookmarks`, shared with GNOME Files |
 
 Nothing is sent anywhere. The app only uses the network when you connect to a
@@ -418,7 +421,7 @@ server.
 ## Uninstalling
 
 ```bash
-sudo apt remove slash-files          # keeps your settings, stars and tags
+sudo apt remove xorez-files          # keeps your settings, stars and tags
 bash scripts/uninstall.sh            # if you installed from source
 bash scripts/uninstall.sh --all      # the same, and removes the settings, stars and tags
 ```
@@ -437,6 +440,8 @@ bash scripts/dev.sh              # build and run without installing
 bash tools/test.sh               # run the tests away from your desktop
 bash scripts/build-deb.sh        # build dist/*.deb
 ```
+
+Part of Xorez. Built by [Khavish Auckaloo](https://khavishauckaloo.github.io).
 
 ## License
 

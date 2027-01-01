@@ -456,7 +456,7 @@ pub fn quick_look(win: &Rc<super::window::Window>) {
         .content_width(980)
         .content_height(700)
         .build();
-    dlg.add_css_class("slash");
+    dlg.add_css_class("xorez");
     let show = Rc::new({
         let body = body.clone();
         move |it: &Item| {

@@ -1,4 +1,4 @@
-# How Slash Files is tested
+# How Xorez Files is tested
 
 - [Running the tests yourself](#running-the-tests-yourself)
 - [How much of the code the tests reach](#how-much-of-the-code-the-tests-reach)

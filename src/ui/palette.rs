@@ -57,7 +57,7 @@ pub fn open(win: &Rc<Window>) {
         .content_width(600)
         .content_height(460)
         .build();
-    dlg.add_css_class("slash");
+    dlg.add_css_class("xorez");
 
     let mut all: Vec<Entry> = (0..COMMANDS.len())
         .filter(|i| COMMANDS[*i].action != "palette")

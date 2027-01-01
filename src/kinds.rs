@@ -37,7 +37,7 @@ impl Kind {
             Kind::Other => "file",
         }
     }
-    /// Muted, from the same family as the Slash Terminal colours.
+    /// Muted, from the same family as the Xorez Terminal colours.
     pub fn color(self) -> &'static str {
         match self {
             Kind::Folder => "#e5e7eb",

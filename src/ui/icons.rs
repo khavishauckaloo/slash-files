@@ -62,7 +62,7 @@ mod line {
     }
     #[glib::object_subclass]
     impl ObjectSubclass for LineIcon {
-        const NAME: &'static str = "SlashLineIcon";
+        const NAME: &'static str = "XorezLineIcon";
         type Type = super::LineIcon;
         type Interfaces = (gdk::Paintable, gtk::SymbolicPaintable);
     }
@@ -141,7 +141,7 @@ mod file {
     }
     #[glib::object_subclass]
     impl ObjectSubclass for FileIcon {
-        const NAME: &'static str = "SlashFileIcon";
+        const NAME: &'static str = "XorezFileIcon";
         type Type = super::FileIcon;
         type Interfaces = (gdk::Paintable,);
     }

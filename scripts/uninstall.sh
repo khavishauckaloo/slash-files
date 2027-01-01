@@ -14,7 +14,7 @@ rm -f "$HOME/.local/bin/$slug" \
       "$data/icons/hicolor/256x256/apps/$app_id.png"
 # Lets "Show in folder" start the app. Only removed if this app wrote it.
 show="$data/dbus-1/services/org.freedesktop.FileManager1.service"
-if grep -qs '^# Written by Slash Files' "$show"; then rm -f "$show"; fi
+if grep -qs '^# Written by Xorez Files' "$show"; then rm -f "$show"; fi
 if [ "${1:-}" = "--all" ]; then
     config="${XDG_CONFIG_HOME:-$HOME/.config}/$slug"
     rm -f "$config/settings.json" "$data/$slug/marks.json"

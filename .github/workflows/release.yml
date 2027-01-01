@@ -32,8 +32,8 @@ jobs:
       - name: Give it a name the README can link to
         run: |
           cd dist
-          mv slash-files_*_amd64.deb slash-files_amd64.deb
-          sha256sum slash-files_amd64.deb > SHA256SUMS
+          mv xorez-files_*_amd64.deb xorez-files_amd64.deb
+          sha256sum xorez-files_amd64.deb > SHA256SUMS
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,5 +42,5 @@ jobs:
             $1 == "##" && $2 == v {on=1; next}
             on && /^## / {exit}
             on' CHANGELOG.md > notes.md
-          gh release create "$GITHUB_REF_NAME" dist/slash-files_amd64.deb dist/SHA256SUMS \
-            --title "Slash Files ${GITHUB_REF_NAME#v}" --notes-file notes.md
+          gh release create "$GITHUB_REF_NAME" dist/xorez-files_amd64.deb dist/SHA256SUMS \
+            --title "Xorez Files ${GITHUB_REF_NAME#v}" --notes-file notes.md

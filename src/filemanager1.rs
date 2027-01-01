@@ -1,5 +1,5 @@
 //! `org.freedesktop.FileManager1`, which browsers and other apps call for
-//! "Show in folder". It is only taken over while Slash Files is the default.
+//! "Show in folder". It is only taken over while Xorez Files is the default.
 
 use std::cell::RefCell;
 
@@ -8,7 +8,7 @@ use gtk::{gio, glib, prelude::*};
 pub const NAME: &str = "org.freedesktop.FileManager1";
 const PATH: &str = "/org/freedesktop/FileManager1";
 /// Marks the activation file as ours, so that nobody else's is replaced or removed.
-const MARK: &str = "# Written by Slash Files";
+const MARK: &str = "# Written by Xorez Files";
 
 const XML: &str = r#"<node>
   <interface name="org.freedesktop.FileManager1">
@@ -95,7 +95,7 @@ pub fn is_default() -> bool {
         .is_some_and(|i| i.starts_with(crate::APP_ID))
 }
 
-/// Takes the name, or gives it up, to match whether Slash Files is the default.
+/// Takes the name, or gives it up, to match whether Xorez Files is the default.
 pub fn sync(app: &adw::Application) {
     let Some(bus) = app.dbus_connection() else {
         return;
@@ -180,13 +180,13 @@ mod tests {
     fn the_activation_file_is_ours_to_write_and_remove() {
         let dir = tempfile::tempdir().unwrap();
         let file = dir.path().join("services/fm.service");
-        let program = std::path::Path::new("/usr/bin/slash files");
+        let program = std::path::Path::new("/usr/bin/xorez files");
         assert!(!write_activation(&file, None));
         assert!(write_activation(&file, Some(program)));
         assert!(!write_activation(&file, Some(program)));
         let text = std::fs::read_to_string(&file).unwrap();
         assert!(text.contains("Name=org.freedesktop.FileManager1\n"));
-        assert!(text.ends_with("\"/usr/bin/slash files\"\n"));
+        assert!(text.ends_with("\"/usr/bin/xorez files\"\n"));
         assert!(write_activation(&file, None));
         assert!(!file.exists());
 

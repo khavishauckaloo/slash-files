@@ -872,7 +872,7 @@ impl Pane {
                 }
                 Ok(changed
                     .into_iter()
-                    .filter(|u| !u.contains("/.~slash-"))
+                    .filter(|u| !u.contains("/.~xorez-"))
                     .map(|u| {
                         let f = gio::File::for_uri(&u);
                         let d = if f.parent().is_some_and(|p| p.equal(&here)) {

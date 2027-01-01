@@ -1,6 +1,6 @@
 # Architecture
 
-Slash Files is one GTK application. The code that changes files knows nothing
+Xorez Files is one GTK application. The code that changes files knows nothing
 about windows, and the window never touches a file itself.
 
 ```mermaid
@@ -21,6 +21,7 @@ flowchart TD
 | File | Job |
 |---|---|
 | `src/main.rs` | Command line, and starting the app |
+| `src/migrate.rs` | Keeps settings and tags from before the rename |
 | `src/ops.rs` | Copy, move, rename, trash, delete and undo |
 | `src/archive.rs` | Making and unpacking archives |
 | `src/search.rs` | Search, duplicates and disk usage |

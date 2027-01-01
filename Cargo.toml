@@ -1,12 +1,12 @@
 [package]
-name = "slash-files"
+name = "xorez-files"
 version = "1.0.0"
 edition = "2021"
 rust-version = "1.92"
 description = "A file manager for the Linux desktop"
 license = "Apache-2.0"
 authors = ["Khavish Auckaloo"]
-repository = "https://github.com/khavishauckaloo/slash-files"
+repository = "https://github.com/khavishauckaloo/xorez-files"
 
 [dependencies]
 gtk = { package = "gtk4", version = "0.11", features = ["v4_14"] }

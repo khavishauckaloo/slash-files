@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
 # Shared by the other scripts, which set src.
 # shellcheck disable=SC2034,SC2154
-name="Slash Files"
-slug="slash-files"
-app_id="io.github.khavishauckaloo.SlashFiles"
+name="Xorez Files"
+slug="xorez-files"
+app_id="io.github.khavishauckaloo.XorezFiles"
 version="$(sed -n 's/^version = "\(.*\)"$/\1/p' "$src/Cargo.toml" | head -n 1)"
 
 # What the app uses while it runs. The package depends on all of it, and

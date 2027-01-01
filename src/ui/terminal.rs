@@ -54,8 +54,8 @@ impl Terminal {
             Some(&c("#181818")),
             &pal.iter().collect::<Vec<_>>(),
         );
-        term.set_color_cursor(Some(&c("#7fb08f")));
-        term.set_color_highlight(Some(&c("#2f4236")));
+        term.set_color_cursor(Some(&c("#c45cff")));
+        term.set_color_highlight(Some(&c("#3d2552")));
         term.set_color_highlight_foreground(Some(&c("#eeeeee")));
         term.set_font(Some(&pango::FontDescription::from_string(
             "Liberation Mono, Ubuntu Mono, monospace 10.5",
@@ -158,7 +158,7 @@ impl Terminal {
             vte::PtyFlags::DEFAULT,
             dir.to_str(),
             &[&shell()],
-            &["TERM_PROGRAM=slash-files"],
+            &["TERM_PROGRAM=xorez-files"],
             glib::SpawnFlags::DEFAULT,
             || {},
             -1,

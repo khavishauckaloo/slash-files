@@ -150,7 +150,7 @@ pub fn create(
         ));
     }
     let tmp = tempfile::Builder::new()
-        .prefix(".~slash-")
+        .prefix(".~xorez-")
         .tempfile_in(dir)?;
     let mut list = vec![];
     for i in items {
@@ -336,7 +336,7 @@ pub fn extract(path: &Path, dest: &Path, password: Option<&str>, ctl: &Control) 
         p.total_bytes += fs::metadata(path).map_or(0, |m| m.len());
     });
     let tmp = tempfile::Builder::new()
-        .prefix(".~slash-")
+        .prefix(".~xorez-")
         .tempdir_in(dest)?;
     let root = tmp.path().join("x");
     fs::create_dir(&root)?;

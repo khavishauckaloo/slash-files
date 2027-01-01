@@ -15,7 +15,7 @@ done
 export CARGO_HOME="${CARGO_HOME:-$HOME/.cargo}" RUSTUP_HOME="${RUSTUP_HOME:-$HOME/.rustup}"
 HOME="$(mktemp -d)"
 trap 'rm -rf "$HOME"' EXIT
-export HOME SLASH_TEST_HOME="$HOME/files"
+export HOME XOREZ_TEST_HOME="$HOME/files"
 export LANG=C.UTF-8 GDK_BACKEND=x11 GSK_RENDERER=cairo GTK_A11Y=none
 # Without this, file choosers ask a desktop service the test screen does not have.
 export GDK_DEBUG=no-portals

@@ -922,7 +922,7 @@ mod tests {
     #[test]
     #[cfg(feature = "loop-devices")]
     fn opens_disk_images() {
-        let Some(dir) = std::env::var_os("SLASH_TEST_IMAGES").map(PathBuf::from) else {
+        let Some(dir) = std::env::var_os("XOREZ_TEST_IMAGES").map(PathBuf::from) else {
             return;
         };
         let attached = |file: &Path| {
@@ -972,7 +972,7 @@ mod tests {
     #[test]
     #[cfg(feature = "loop-devices")]
     fn formats_a_real_image() {
-        let Ok(dev) = std::env::var("SLASH_TEST_LOOP") else {
+        let Ok(dev) = std::env::var("XOREZ_TEST_LOOP") else {
             panic!("run tools/test-drives.sh")
         };
         assert!(dev.starts_with("/dev/loop"));

@@ -821,7 +821,7 @@ impl Job<'_> {
         is_move: bool,
     ) -> Option<gio::File> {
         let cancel = self.ctl.cancel.clone();
-        let tmp = dir.child(format!(".~slash-{:08x}", glib::random_int()));
+        let tmp = dir.child(format!(".~xorez-{:08x}", glib::random_int()));
         let start = self.ctl.progress.lock().unwrap().done_bytes;
         let ctl = self.ctl;
         let mut cb = |done: i64, _total: i64| {
@@ -898,7 +898,7 @@ impl Job<'_> {
                 let Some(parent) = from.parent() else {
                     continue;
                 };
-                let tmp = parent.child(format!(".~slash-{:08x}", glib::random_int()));
+                let tmp = parent.child(format!(".~xorez-{:08x}", glib::random_int()));
                 match from.move_(&tmp, flags, Some(&cancel), None) {
                     Ok(()) => staged.push((from, tmp, to)),
                     Err(e) => self.fail(&from, e.message()),

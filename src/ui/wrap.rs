@@ -36,7 +36,7 @@ mod imp {
 
     #[glib::object_subclass]
     impl ObjectSubclass for Wrap {
-        const NAME: &'static str = "SlashWrap";
+        const NAME: &'static str = "XorezWrap";
         type Type = super::Wrap;
         type ParentType = gtk::LayoutManager;
     }

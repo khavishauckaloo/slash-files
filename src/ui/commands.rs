@@ -318,7 +318,7 @@ pub const COMMANDS: &[Command] = &[
         "keyboard",
         &["<Ctrl>question", "F1"],
     ),
-    c("App", "about", "About Slash Files", "info", &[]),
+    c("App", "about", "About Xorez Files", "info", &[]),
 ];
 
 /// Keys that must reach a text field first, so the window handles them itself.

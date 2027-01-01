@@ -310,13 +310,13 @@ thread_local! {
 }
 
 pub fn dir() -> PathBuf {
-    glib::user_config_dir().join("slash-files")
+    glib::user_config_dir().join("xorez-files")
 }
 fn settings_path() -> PathBuf {
     dir().join("settings.json")
 }
 fn marks_path() -> PathBuf {
-    glib::user_data_dir().join("slash-files/marks.json")
+    glib::user_data_dir().join("xorez-files/marks.json")
 }
 
 fn load<T: DeserializeOwned + Default>(p: PathBuf) -> T {
@@ -326,7 +326,7 @@ fn load<T: DeserializeOwned + Default>(p: PathBuf) -> T {
     serde_json::from_slice(&text).unwrap_or_else(|e| {
         // Keep the unreadable file so nothing in it is lost.
         eprintln!(
-            "slash-files: {} could not be read ({e}), using defaults",
+            "xorez-files: {} could not be read ({e}), using defaults",
             p.display()
         );
         let _ = std::fs::rename(&p, p.with_extension("json.broken"));
@@ -344,7 +344,7 @@ fn save<T: Serialize>(p: PathBuf, v: &T) {
         Ok(())
     };
     if let Err(e) = write() {
-        eprintln!("slash-files: {} could not be saved: {e}", p.display());
+        eprintln!("xorez-files: {} could not be saved: {e}", p.display());
     }
 }
 

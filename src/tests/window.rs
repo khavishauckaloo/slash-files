@@ -1806,7 +1806,7 @@ fn open_app(home: &std::path::Path) -> Test {
 #[test]
 #[ignore = "needs a screen: bash tools/test.sh"]
 fn the_window() {
-    let home = PathBuf::from(std::env::var_os("SLASH_TEST_HOME").expect("run tools/test.sh"));
+    let home = PathBuf::from(std::env::var_os("XOREZ_TEST_HOME").expect("run tools/test.sh"));
     for d in ["Pictures", "Code"] {
         std::fs::create_dir_all(home.join(d)).unwrap();
     }
@@ -1858,9 +1858,9 @@ fn the_window() {
 fn the_drive_dialogs() {
     use crate::drives;
     use crate::ui::drives::{open, Then, Which};
-    let home = PathBuf::from(std::env::var_os("SLASH_TEST_HOME").expect("run test-drives.sh"));
+    let home = PathBuf::from(std::env::var_os("XOREZ_TEST_HOME").expect("run test-drives.sh"));
     std::fs::create_dir_all(&home).unwrap();
-    let dev = PathBuf::from(std::env::var("SLASH_TEST_LOOP").expect("run test-drives.sh"));
+    let dev = PathBuf::from(std::env::var("XOREZ_TEST_LOOP").expect("run test-drives.sh"));
     assert!(dev.to_string_lossy().starts_with("/dev/loop"));
     let t = open_app(&home);
     let volume = || {

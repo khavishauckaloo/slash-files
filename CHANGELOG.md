@@ -2,7 +2,9 @@
 
 ## 1.0.0
 
-Initial release.
+Initial release, renamed from Slash Files, with amethyst borders and accents.
+Installing it replaces Slash Files and keeps your settings, tags, stars and
+bookmarks.
 
 ### Features
 
@@ -29,5 +31,5 @@ Initial release.
 - A `.deb` that installs everything its features use, and an installer from
   source.
 - **Make default** for folders, archives and ISO images.
-- **Show in folder** in browsers and other apps opens here, when Slash Files is
+- **Show in folder** in browsers and other apps opens here, when Xorez Files is
   the default file manager.
