@@ -79,7 +79,7 @@ jobs:
           rustup update stable
       - uses: actions/checkout@v5
       - run: bash scripts/build-deb.sh
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: package
           path: dist/*.deb
@@ -96,7 +96,7 @@ jobs:
       matrix:
         system: ["24.04", "26.04"]
     steps:
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v7
         with:
           name: package
           path: dist
